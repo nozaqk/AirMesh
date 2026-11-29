@@ -137,7 +137,7 @@ private fun LocalConnectionScreen(
     ) {
         Icon(Icons.Filled.Lan, null, modifier = Modifier.size(64.dp), tint = MaterialTheme.colorScheme.primary)
         Spacer(Modifier.height(16.dp))
-        Text("LOCAL BITVOID", style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
+        Text("LOCAL AIRMESH", style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
         Text(
             "Internet and cloud accounts are not required.\nConnect this phone and the Server to the same Wi-Fi.",
             textAlign = TextAlign.Center,

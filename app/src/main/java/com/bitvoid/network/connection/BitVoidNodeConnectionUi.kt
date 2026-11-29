@@ -51,7 +51,7 @@ fun BitVoidHardwareConnectionCard(state: BitVoidConnectionState, onRefresh: () -
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 Icon(Icons.Filled.Router, contentDescription = null, tint = accent, modifier = Modifier.size(24.dp))
                 Column(Modifier.weight(1f)) {
-                    Text("BITVOID GATEWAY API", style = MaterialTheme.typography.titleSmall, color = VoidTextPrimary, fontWeight = FontWeight.Bold)
+                    Text("AIRMESH GATEWAY API", style = MaterialTheme.typography.titleSmall, color = VoidTextPrimary, fontWeight = FontWeight.Bold)
                     Text(state.statusMessage, style = MaterialTheme.typography.labelSmall, color = VoidTextSecondary, maxLines = 2, overflow = TextOverflow.Ellipsis)
                 }
                 if (state.phase == BitVoidConnectionPhase.BINDING || state.phase == BitVoidConnectionPhase.DISCOVERING) CircularProgressIndicator(color = VoidCyan, strokeWidth = 2.dp, modifier = Modifier.size(22.dp))

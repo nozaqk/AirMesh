@@ -189,7 +189,7 @@ class BitVoidConnectionManager(
                 runCatching { connectivityManager.bindProcessToNetwork(null) }
                 _state.value = BitVoidConnectionState(
                     phase = BitVoidConnectionPhase.WAITING_FOR_WIFI,
-                    statusMessage = "BitVoid_Node disconnected. Waiting for the ESP node Wi-Fi."
+                    statusMessage = "AirMesh node disconnected. Waiting for the ESP node Wi-Fi."
                 )
             }
         }
@@ -375,7 +375,7 @@ class BitVoidConnectionManager(
                 errorMessage = if (endpoint == null) {
                     "No mDNS A record, DNS-SD HTTP service, or AirMesh gateway API response was received."
                 } else {
-                    "The discovered endpoint did not provide a compatible X-BitVoid-Node identity."
+                    "The discovered endpoint did not provide a compatible AirMesh gateway identity."
                 }
             )
         }

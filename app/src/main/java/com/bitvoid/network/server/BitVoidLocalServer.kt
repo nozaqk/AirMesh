@@ -2006,7 +2006,7 @@ class BitVoidLocalServer(
             return buildPaddedTextResponse(
                 status = Response.Status.NOT_FOUND,
                 mimeType = "application/json; charset=utf-8",
-                body = """{"error":"user_not_on_node","detail":"User @${jsonEscape(targetUsername.trim().removePrefix("@"))} is not available on this BitVoid node or local Wi-Fi."}""",
+                body = """{"error":"user_not_on_node","detail":"User @${jsonEscape(targetUsername.trim().removePrefix("@"))} is not available on this AirMesh node or local Wi-Fi."}""",
                 token = ephemeralToken
             )
         }
