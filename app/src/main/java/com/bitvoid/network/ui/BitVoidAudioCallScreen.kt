@@ -98,7 +98,7 @@ fun BitVoidAudioCallScreen(
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             Text(
-                text = "BITVOID AUDIO",
+                text = "AIRMESH AUDIO",
                 style = MaterialTheme.typography.labelLarge,
                 color = Color(0xFF7DFFCB),
                 fontWeight = FontWeight.Bold

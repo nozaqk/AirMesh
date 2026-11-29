@@ -668,7 +668,7 @@ private fun BitVoidSpaceKind.toConversationKind(): ConversationKind = when (this
 private fun initials(value: String): String {
     val words = value.trim().split(Regex("\\s+")).filter { it.isNotEmpty() }
     return when {
-        words.isEmpty() -> "BV"
+        words.isEmpty() -> "AM"
         words.size == 1 -> words.first().take(2).uppercase(Locale.US)
         else -> "${words.first().first()}${words.last().first()}".uppercase(Locale.US)
     }

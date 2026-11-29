@@ -2858,7 +2858,7 @@ private fun downloadAttachment(
         .substringAfterLast('\\')
         .replace(Regex("[^A-Za-z0-9._ -]"), "_")
         .take(120)
-        .ifBlank { "bitvoid-attachment" }
+        .ifBlank { "airmesh-attachment" }
     try {
         val request = DownloadManager.Request(Uri.parse(url)).apply {
             setTitle(safeName)

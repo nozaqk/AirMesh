@@ -348,7 +348,7 @@ class BitVoidClientManager(private val context: Context) {
                     meshNodeCount = discovery.nodeCount,
                     statusMessage = "Preparing a shared AirMesh gateway on $activeSsid…",
                     errorMessage = if (reportMissingNode) {
-                        "Unable to start or find a AirMesh app gateway on $activeSsid."
+                        "Unable to start or find an AirMesh app gateway on $activeSsid."
                     } else {
                         null
                     }
@@ -368,7 +368,7 @@ class BitVoidClientManager(private val context: Context) {
         val normalized = normalizeLocalPortalUrl(rawUrl)?.trimEnd('/')
         if (normalized == null) {
             BitVoidNodeStateHolder.updateClientState {
-                it.copy(errorMessage = "Enter a local gateway such as http://bitvoid.local or http://192.168.1.20:8080.")
+                it.copy(errorMessage = "Enter a local gateway such as http://192.168.1.20:8080.")
             }
             return false
         }

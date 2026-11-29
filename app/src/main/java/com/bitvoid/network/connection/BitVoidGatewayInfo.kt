@@ -21,7 +21,7 @@ data class BitVoidGatewayInfo(
     companion object {
         fun parse(json: JSONObject): BitVoidGatewayInfo {
             require(json.optString("service") == "bitvoid") {
-                "The endpoint is not a AirMesh gateway."
+                "The endpoint is not an AirMesh gateway."
             }
             val protocol = json.optJSONObject("protocol")
                 ?: throw IllegalArgumentException("Gateway protocol metadata is missing.")

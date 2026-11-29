@@ -100,7 +100,7 @@ fun BitVoidConnectionGateScreen(
             }
             Spacer(Modifier.height(22.dp))
             Text(
-                text = if (reconnecting) "CONNECTING BITVOID" else "CONNECTION LOST",
+                text = if (reconnecting) "CONNECTING AIRMESH" else "CONNECTION LOST",
                 style = MaterialTheme.typography.headlineSmall,
                 fontWeight = FontWeight.Bold,
                 color = if (reconnecting) {
@@ -113,7 +113,7 @@ fun BitVoidConnectionGateScreen(
             Spacer(Modifier.height(8.dp))
             Text(
                 text = if (reconnecting) {
-                    "Checking for a AirMesh server on the connected local Wi-Fi, then trying the cloud backend."
+                    "Checking for an AirMesh server on the connected local Wi-Fi, then trying the cloud backend."
                 } else {
                     "Connect to the local AirMesh Wi-Fi or restore internet access. The app will retry automatically."
                 },
@@ -177,10 +177,10 @@ fun BitVoidAccountAccessScreen(
             ) {
                 Surface(shape = CircleShape, color = MaterialTheme.colorScheme.primaryContainer, modifier = Modifier.size(64.dp)) {
                     Box(contentAlignment = Alignment.Center) {
-                        Text("BV", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.ExtraBold)
+                        Text("AM", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.ExtraBold)
                     }
                 }
-                Text("BITVOID", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
+                Text("AIRMESH", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
                 Row(horizontalArrangement = Arrangement.spacedBy(7.dp), verticalAlignment = Alignment.CenterVertically) {
                     Icon(
                         imageVector = if (backendState.type == BitVoidBackendType.CAMPUS) Icons.Filled.Lan else Icons.Filled.CloudDone,
